@@ -1,0 +1,7 @@
+# Citlivé súbory
+config/db_config.R
+*.env
+
+# R dočasné súbory
+.Rhistory
+.RData
